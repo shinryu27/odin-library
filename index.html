@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Odin Library</title>
+</head>
+<body>
+    <div class="header">
+        <h1>My Library</h1>
+        <button id="new-book-btn">Add New Book</button>
+    </div>
+
+    <div id="library-container">
+        <div id="cards"></div>
+    </div>
+
+    <footer class="footer">
+        <img src="">
+    </footer>
+
+    <dialog id="inputData">
+        <button class="close-btn">⨯</button>
+        <form id="new-book-form" method="post" action="#">
+        <div>
+            <label for="title">Title:</label>
+            <input type="text" id="title">
+        </div>
+        <div>
+            <label for="author">Author:</label>
+            <input type="text" id="author">
+        </div>
+        <div>
+            <label for="pages">Pages:</label>
+            <input type="number" id="pages">
+        </div>
+        <div>
+            <label for="read">Read:</label>
+            <input type="checkbox" id="read">
+        </div>
+        
+        <input type="submit" value="Add Book">
+    </form>
+    </dialog>
+    <!-- Moved the script to the end of the body -->
+    <script src="script.js"></script>
+</body>
+</html>
