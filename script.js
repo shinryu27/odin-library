@@ -1,4 +1,4 @@
-const myLibrary = [];
+let myLibrary = [];
 
 function Book(title, author, pages, read) {
   // the constructor...
@@ -14,9 +14,6 @@ function addBookToLibrary(title, author, pages, read) {
     let newBook = new Book(title, author, pages, read);
     myLibrary.push(newBook);
 }
-
-addBookToLibrary("War and Peace", "Leo Tolstoy", 1200, false);
-//console.log(myLibrary);
 
 function truncText(str) {
   if (str.length > 20) {
